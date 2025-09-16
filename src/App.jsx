@@ -1,4 +1,4 @@
-import Header from './components/header/header';
+import Header from "./components/Header/Header";
 import Food from './components/food/food';
 import Sous from './components/sous/sous';
 import Card from './components/card/card';
