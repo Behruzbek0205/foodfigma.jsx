@@ -7,6 +7,7 @@ import Install from "./components/install/Install";
 import Comment from "./components/comment/Comment";
 import Footer from "./components/footer/Footer";
 
+
 function App() {
   return (
     <>
